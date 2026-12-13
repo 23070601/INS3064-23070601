@@ -1,19 +1,23 @@
-# --- macOS ---
+# OS / editor
 .DS_Store
-
-# --- Secrets / local overrides ---
-.env
-.env.local
-
-# --- Dependencies (this project is build-step free, but keep these out anyway) ---
-vendor/
-node_modules/
-
-# --- Logs & caches ---
-*.log
-cache/
-
-# --- Editor noise ---
+Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Dependencies
+vendor/
+node_modules/
+
+# Media and archives (videos go to YouTube, not Git)
+*.mp4
+*.mkv
+*.mov
+*.zip
+*.rar
+
+# Logs, caches, and local secrets
+*.log
+cache/
+.env
+.env.local
