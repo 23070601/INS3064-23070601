@@ -28,4 +28,4 @@ Design and execute SQL DDL scripts for student management, e-commerce products, 
 - Added DROP DATABASE IF EXISTS headers so scripts re-run cleanly from top to bottom.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=szKGPsNBb7o

@@ -28,4 +28,4 @@ Practice SQL CRUD operations, filtering, pagination, and summary reporting on a 
 - Added USE store_db; to Ex2.sql and Ex3.sql so each script targets the right database independently.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=KBev7auMTLI

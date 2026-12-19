@@ -26,4 +26,4 @@ Write JOIN, aggregate reporting, and complex analytical SQL queries against the 
 - Tested all queries top-to-bottom in MySQL to confirm clean execution without errors.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=OMEvK29eaNY

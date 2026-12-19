@@ -26,4 +26,4 @@ Build a self-contained personal portfolio page in PHP displaying bio, education,
 - Escaped all rendered array items with htmlspecialchars() to keep HTML valid.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=S-8o7_-vk2g

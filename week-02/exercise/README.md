@@ -28,4 +28,4 @@ Practice PHP conditionals, nested loops, and custom functions through BMI calcul
 - Ensured perfect squares take visual priority cleanly over multiples of 10 in the multiplication table.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=2iCFGizZXI8

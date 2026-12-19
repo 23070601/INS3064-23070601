@@ -28,4 +28,4 @@ Design relational schemas for a blog platform and e-commerce store, and normaliz
 - Fixed Ex1.sql with DROP DATABASE IF EXISTS and InnoDB/ON DELETE definitions.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=gVtJNqsQsw8

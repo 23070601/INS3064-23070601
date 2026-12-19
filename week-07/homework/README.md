@@ -26,4 +26,4 @@ Write 10 advanced SQL queries against Homework 06's bookstore database covering 
 - Avoided Cartesian multiplication between order_items and reviews by aggregating sales and reviews in separate subqueries before joining in v_book_sales_summary.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=vSGt5q5u5To

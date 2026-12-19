@@ -28,4 +28,4 @@ Practice basic PHP output, embedding variables and loops into HTML5, and buildin
 - Adjusted default timezone to Asia/Ho_Chi_Minh so greeting hours match local Vietnam time.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=V8O3LRMZ2t0

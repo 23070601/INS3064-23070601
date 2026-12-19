@@ -1,8 +1,8 @@
 # Week 07 — Advanced SQL
 
 ## Assignments
-- **In-class Exercise:** [`week-07/exercise`](exercise) — Video: _Pending OBS recording_
-- **Homework:** [`week-07/homework`](homework) — Video: _Pending OBS recording_
+- **In-class Exercise:** [`week-07/exercise`](exercise) — Video: https://www.youtube.com/watch?v=OMEvK29eaNY
+- **Homework:** [`week-07/homework`](homework) — Video: https://www.youtube.com/watch?v=vSGt5q5u5To
 
 ## Key Takeaways
 - Combining INNER JOIN, LEFT JOIN, and anti-joins (LEFT JOIN + IS NULL) for relational analysis.

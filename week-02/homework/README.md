@@ -26,4 +26,4 @@ Process student score arrays to compute averages, min/max scores, letter grades,
 - Used spaceship operator (<=>) inside usort() to keep descending average sorting concise.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=7m_2pe6dQYI

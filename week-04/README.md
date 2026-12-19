@@ -1,7 +1,7 @@
 # Week 04 — Introduction to MySQL
 
 ## Assignments
-- **In-class Exercise:** [`week-04/exercise`](exercise) — Video: _Pending OBS recording_
+- **In-class Exercise:** [`week-04/exercise`](exercise) — Video: https://www.youtube.com/watch?v=szKGPsNBb7o
 - **Homework:** [`week-04/homework`](homework) — Video: https://www.youtube.com/watch?v=0Wkz4MhEkSE
 
 ## Key Takeaways

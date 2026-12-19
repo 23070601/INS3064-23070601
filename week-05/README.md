@@ -1,7 +1,7 @@
 # Week 05 — Introduction to SQL
 
 ## Assignments
-- **In-class Exercise:** [`week-05/exercise`](exercise) — Video: _Pending OBS recording_
+- **In-class Exercise:** [`week-05/exercise`](exercise) — Video: https://www.youtube.com/watch?v=KBev7auMTLI
 - **Homework:** [`week-05/homework`](homework) — Video: https://www.youtube.com/watch?v=s1SHgo8W9LY
 
 ## Key Takeaways

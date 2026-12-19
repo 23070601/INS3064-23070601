@@ -29,4 +29,4 @@ Create a 3-page registration, developer survey, and summary workflow persisting 
 - Filtered submitted checkbox values against an allowlist to prevent tampered form options.
 
 ## Demo video
-_Pending OBS recording_
+https://www.youtube.com/watch?v=vnndwg3H8P4

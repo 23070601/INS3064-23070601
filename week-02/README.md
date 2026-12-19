@@ -1,8 +1,8 @@
 # Week 02 — Programming with PHP
 
 ## Assignments
-- **In-class Exercise:** [`week-02/exercise`](exercise) — Video: _Pending OBS recording_
-- **Homework:** [`week-02/homework`](homework) — Video: _Pending OBS recording_
+- **In-class Exercise:** [`week-02/exercise`](exercise) — Video: https://www.youtube.com/watch?v=2iCFGizZXI8
+- **Homework:** [`week-02/homework`](homework) — Video: https://www.youtube.com/watch?v=7m_2pe6dQYI
 
 ## Key Takeaways
 - Applying arithmetic operators and if/elseif/else chains for BMI and grade classification.
